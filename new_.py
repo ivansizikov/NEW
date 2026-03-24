@@ -1,7 +1,6 @@
 # Импорт функции получения случайных чисел
 # из модуля random.
 from random import randint
-from math import e
 
 # Получаем случайное число в диапазоне от 1 до 100.
 number = randint(1, 100)
